@@ -4,7 +4,7 @@
 
 ## Как установить
 
-1. Скачай лаунчер: [ссылка на JWE3Launcher.exe]
+1. Скачай лаунчер: [[ссылка на JWE3Launcher]](https://github.com/burlyaev/JWE3-Russian-Localization/releases/tag/v1.9.2)
 2. Запусти его.
 3. Нажми «Проверить и установить».
 4. Нажми «Играть».
